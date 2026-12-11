@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Risk-Based Harmonic Testing Above 100 GHz — Supplemental Materials</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+<h1>Risk-Based Harmonic Testing Above 100 GHz — Supplemental Materials</h1>
+<p>IEEE EMC+SIPI 2027</p>
+<p>Public FCC data only. Devices are identified by FCC ID only.</p>
+</div></header>
+<main>
+
+<section id="fcc-survey">
+<h2>1. FCC Filing Survey Supplement</h2>
+<p>Workbook of FCC equipment authorizations (2021–2026) reviewed for emissions above 100 GHz. Every FCC ID row links to the public FCC OET Equipment Authorization System exhibit list for that FCC grant. Reports are identified by FCC attachment ID.</p>
+<div class="card">
+<a class="btn" href="data/FCC_ID_above100GHz_supplement.xlsx" download>Download FCC_ID_above100GHz_supplement.xlsx</a>
+<p class="meta">Excel workbook (.xlsx), 113.9 KiB (116,642 bytes), 3 sheets.</p>
+</div>
+<h3>Workbook contents</h3>
+<table>
+<thead><tr><th>Sheet</th><th>Rows</th><th>Description</th></tr></thead>
+<tbody>
+<tr><td><code>Summary</code></td><td class="num">—</td><td>Counts by review tier, band, public-report status, frequency coverage and report status. Values are formulas over the other two sheets.</td></tr>
+<tr><td><code>All_628_FCC_IDs</code></td><td class="num">628</td><td>One row per FCC ID: review tier, band, rule part, frequency range, grant actions in the window, public-report status, scan range versus required upper frequency, entries ≥100 GHz, outcome, report counts, link to the FCC record.</td></tr>
+<tr><td><code>Reviewed_Reports</code></td><td class="num">754</td><td>One row per reviewed test report (FCC attachment ID): document type, included or dropped status, drop reason, maximum scan frequency, entries ≥100 GHz, harmonic entries ≥100 GHz (n·f0), link to the FCC record.</td></tr>
+</tbody></table>
+<h3>Summary counts (from the workbook)</h3>
+<table>
+<thead><tr><th>Item</th><th>Total</th><th>Hand-read</th><th>Screened</th></tr></thead>
+<tbody>
+<tr><td>FCC IDs in the study</td><td class="num">628</td><td class="num">76</td><td class="num">552</td></tr>
+<tr><td>Band 57–71 GHz</td><td class="num">356</td><td class="num">30</td><td class="num">326</td></tr>
+<tr><td>Band 76–81 GHz</td><td class="num">252</td><td class="num">30</td><td class="num">222</td></tr>
+<tr><td>Band 92–300 GHz</td><td class="num">16</td><td class="num">16</td><td class="num">0</td></tr>
+<tr><td>Filed range overlaps 92–300 GHz (extends outside)</td><td class="num">4</td><td class="num">0</td><td class="num">4</td></tr>
+<tr><td>Scan stated above 100 GHz</td><td class="num">529</td><td class="num">75</td><td class="num">454</td></tr>
+<tr><td>Scan reaches required upper frequency (15.33 / Part 95M)</td><td class="num">516</td><td class="num">73</td><td class="num">443</td></tr>
+<tr><td>At least one entry ≥100 GHz reported</td><td class="num">241</td><td class="num">58</td><td class="num">183</td></tr>
+<tr><td>Relevant mmWave spurious emission reports</td><td class="num">754</td><td class="num">102</td><td class="num">652</td></tr>
+<tr><td>&nbsp;&nbsp;Included</td><td class="num">604</td><td class="num">70</td><td class="num">534</td></tr>
+<tr><td>&nbsp;&nbsp;Dropped</td><td class="num">150</td><td class="num">32</td><td class="num">118</td></tr>
+<tr><td>FCC IDs with at least one included report</td><td class="num">510</td><td class="num">56</td><td class="num">454</td></tr>
+</tbody></table>
+<p class="muted">Terminology (from the workbook): “harmonic” = emission at n·f0; other entries above 100 GHz are non-harmonic emissions (oscillator spurious emission where LO-related).</p>
+</section>
+
+<section id="simulation">
+<h2>2. Simulation Scripts &amp; Data</h2>
+<p>Scripts and outputs behind the link-budget, separation-distance and aggregate-interference calculations. Only files that contain no internal or non-public data are listed here.</p>
+<table>
+<thead><tr><th>File</th><th>Type</th><th>Size</th><th>Description</th></tr></thead>
+<tbody>
+<tr>
+<td><a href="scripts/compute.py" download><code>compute.py</code></a></td><td>Python script</td><td class="num">6.9 KiB</td>
+<td>Computes emission limits as EIRP (FCC 15.209, 90 and 1000 pW/cm² spurious levels, ETSI −30 dBm), ITU-R P.676 gaseous attenuation and P.838 rain attenuation, terrestrial link budgets and I/N distances, ITU-R RA.769 radio-astronomy thresholds and separation distances, EESS aggregate-density limits, and measurement feasibility. Requires <code>numpy</code>, <code>scipy</code> and <code>itur</code>. Writes <code>results.json</code> to the working directory.</td>
+</tr>
+<tr>
+<td><a href="simulation/results.json" download><code>results.json</code></a></td><td>JSON output</td><td class="num">58.0 KiB</td>
+<td>Output of <code>compute.py</code>. Top-level keys: <code>limits_dBm_per_MHz</code>, <code>gamma</code>, <code>rain25</code>, <code>linkbudget</code>, <code>IN_distance</code>, <code>RA769</code>, <code>RAsep</code>, <code>RAsep_freespace</code>, <code>horizon_km</code>, <code>RAagg</code>, <code>EESS</code>, <code>measure</code>, <code>penetration</code>.</td>
+</tr>
+<tr>
+<td><a href="simulation/v6_mmwsim_v03_crosscheck.json" download><code>v6_mmwsim_v03_crosscheck.json</code></a></td><td>JSON output</td><td class="num">1.2 KiB</td>
+<td>Cross-check values keyed by protected band (115.25–122.25, 148.5–151.5, 155.5–158.5, 164–167, 174.8–191.8, 226–231.5 and 296–306 GHz), each with three sub-entries (<code>111</code>, <code>201</code>, <code>1284</code>) of four values.</td>
+</tr>
+</tbody></table>
+<h3>Add more simulation artifacts</h3>
+<p>Copy files into <code>scripts/</code> (code) or <code>simulation/</code> (data and figures), then add a row to the table above.</p>
+<div class="placeholder">Additional simulation artifacts (figures, scenario files, further scripts) — to be added.</div>
+</section>
+
+<section id="notes">
+<h2>3. Supporting Technical Notes</h2>
+<p>Supporting notes, methodology details and errata will be posted here. Place note files in <code>notes/</code> and link them below.</p>
+<div class="placeholder"><strong>Methodology details</strong> — to be added.</div>
+<div class="placeholder" style="margin-top:.6rem"><strong>Supporting notes</strong> — to be added.</div>
+<div class="placeholder" style="margin-top:.6rem"><strong>Errata</strong> — none posted.</div>
+</section>
+
+</main>
+<footer><p>Supplemental materials for an IEEE EMC+SIPI 2027 submission. All survey data is from public FCC grants.</p></footer>
+</body>
+</html>

@@ -1,0 +1,2933 @@
+{
+ "limits_dBm_per_MHz": {
+  "15.209 avg (500 uV/m @3 m)": -41.23,
+  "15.209 peak (+20 dB)": -21.23,
+  "90 pW/cm2 @3 m (15.255/15.258 spurious)": -9.92,
+  "600 pW/cm2 @3 m (95.3379, 40-200 GHz)": -1.68,
+  "1000 pW/cm2 @3 m (95.3379, >200 GHz)": 0.53,
+  "ETSI EN 305 550 spurious (-30 dBm)": -30.0
+ },
+ "gamma": {
+  "sea level std (1013 hPa,15C,7.5 g/m3)": {
+   "60": 14.7783,
+   "100": 0.4581,
+   "115": 0.8279,
+   "119": 1.9244,
+   "140": 0.9232,
+   "150": 1.1236,
+   "170": 2.4887,
+   "183": 27.6777,
+   "200": 2.8885,
+   "230": 2.6336,
+   "245": 2.9651,
+   "275": 3.9124,
+   "300": 5.2471,
+   "325": 37.8922,
+   "345": 9.42,
+   "380": 298.3758,
+   "450": 243.1593
+  },
+  "sea level humid (1013 hPa,30C,20 g/m3)": {
+   "60": 13.3362,
+   "100": 1.2261,
+   "115": 1.8277,
+   "119": 2.8874,
+   "140": 2.5468,
+   "150": 3.0983,
+   "170": 6.6282,
+   "183": 65.2384,
+   "200": 7.7859,
+   "230": 7.3089,
+   "245": 8.2405,
+   "275": 10.8514,
+   "300": 14.4748,
+   "325": 94.2557,
+   "345": 25.5989,
+   "380": 704.9565,
+   "450": 608.2602
+  },
+  "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)": {
+   "60": 12.6698,
+   "100": 0.1542,
+   "115": 0.3623,
+   "119": 1.5374,
+   "140": 0.2941,
+   "150": 0.3558,
+   "170": 0.8043,
+   "183": 14.0654,
+   "200": 0.9234,
+   "230": 0.8265,
+   "245": 0.9297,
+   "275": 1.2276,
+   "300": 1.6515,
+   "325": 18.1551,
+   "345": 2.9887,
+   "380": 152.9841,
+   "450": 101.6339
+  },
+  "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)": {
+   "60": 10.4747,
+   "100": 0.0478,
+   "115": 0.1615,
+   "119": 1.5245,
+   "140": 0.0816,
+   "150": 0.0968,
+   "170": 0.2155,
+   "183": 7.0426,
+   "200": 0.2464,
+   "230": 0.221,
+   "245": 0.2484,
+   "275": 0.3273,
+   "300": 0.4376,
+   "325": 8.4391,
+   "345": 0.7849,
+   "380": 76.875,
+   "450": 34.2419
+  },
+  "very dry ~5 km (550 hPa,-10C,0.3 g/m3)": {
+   "60": 10.7983,
+   "100": 0.0241,
+   "115": 0.133,
+   "119": 1.5531,
+   "140": 0.0303,
+   "150": 0.0335,
+   "170": 0.0692,
+   "183": 2.209,
+   "200": 0.0788,
+   "230": 0.0715,
+   "245": 0.0803,
+   "275": 0.1052,
+   "300": 0.1396,
+   "325": 2.6075,
+   "345": 0.2474,
+   "380": 24.0168,
+   "450": 10.4363
+  }
+ },
+ "rain25": {
+  "100": 12.26,
+  "140": 12.76,
+  "200": 12.78,
+  "300": 12.36
+ },
+ "linkbudget": [
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 100,
+   "d": 3,
+   "Gr": 0,
+   "FSPL": 82.0,
+   "gas": 0.001,
+   "Pr": -123.2,
+   "N": -104,
+   "IN": -19.2
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 100,
+   "d": 3,
+   "Gr": 20,
+   "FSPL": 82.0,
+   "gas": 0.001,
+   "Pr": -103.2,
+   "N": -104,
+   "IN": 0.8
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 100,
+   "d": 3,
+   "Gr": 40,
+   "FSPL": 82.0,
+   "gas": 0.001,
+   "Pr": -83.2,
+   "N": -104,
+   "IN": 20.8
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 100,
+   "d": 10,
+   "Gr": 0,
+   "FSPL": 92.4,
+   "gas": 0.005,
+   "Pr": -133.7,
+   "N": -104,
+   "IN": -29.7
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 100,
+   "d": 10,
+   "Gr": 20,
+   "FSPL": 92.4,
+   "gas": 0.005,
+   "Pr": -113.7,
+   "N": -104,
+   "IN": -9.7
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 100,
+   "d": 10,
+   "Gr": 40,
+   "FSPL": 92.4,
+   "gas": 0.005,
+   "Pr": -93.7,
+   "N": -104,
+   "IN": 10.3
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 100,
+   "d": 100,
+   "Gr": 0,
+   "FSPL": 112.4,
+   "gas": 0.046,
+   "Pr": -153.7,
+   "N": -104,
+   "IN": -49.7
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 100,
+   "d": 100,
+   "Gr": 20,
+   "FSPL": 112.4,
+   "gas": 0.046,
+   "Pr": -133.7,
+   "N": -104,
+   "IN": -29.7
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 100,
+   "d": 100,
+   "Gr": 40,
+   "FSPL": 112.4,
+   "gas": 0.046,
+   "Pr": -113.7,
+   "N": -104,
+   "IN": -9.7
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 140,
+   "d": 3,
+   "Gr": 0,
+   "FSPL": 84.9,
+   "gas": 0.003,
+   "Pr": -126.1,
+   "N": -104,
+   "IN": -22.1
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 140,
+   "d": 3,
+   "Gr": 20,
+   "FSPL": 84.9,
+   "gas": 0.003,
+   "Pr": -106.1,
+   "N": -104,
+   "IN": -2.1
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 140,
+   "d": 3,
+   "Gr": 40,
+   "FSPL": 84.9,
+   "gas": 0.003,
+   "Pr": -86.1,
+   "N": -104,
+   "IN": 17.9
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 140,
+   "d": 10,
+   "Gr": 0,
+   "FSPL": 95.4,
+   "gas": 0.009,
+   "Pr": -136.6,
+   "N": -104,
+   "IN": -32.6
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 140,
+   "d": 10,
+   "Gr": 20,
+   "FSPL": 95.4,
+   "gas": 0.009,
+   "Pr": -116.6,
+   "N": -104,
+   "IN": -12.6
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 140,
+   "d": 10,
+   "Gr": 40,
+   "FSPL": 95.4,
+   "gas": 0.009,
+   "Pr": -96.6,
+   "N": -104,
+   "IN": 7.4
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 140,
+   "d": 100,
+   "Gr": 0,
+   "FSPL": 115.4,
+   "gas": 0.092,
+   "Pr": -156.7,
+   "N": -104,
+   "IN": -52.7
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 140,
+   "d": 100,
+   "Gr": 20,
+   "FSPL": 115.4,
+   "gas": 0.092,
+   "Pr": -136.7,
+   "N": -104,
+   "IN": -32.7
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 140,
+   "d": 100,
+   "Gr": 40,
+   "FSPL": 115.4,
+   "gas": 0.092,
+   "Pr": -116.7,
+   "N": -104,
+   "IN": -12.7
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 200,
+   "d": 3,
+   "Gr": 0,
+   "FSPL": 88.0,
+   "gas": 0.009,
+   "Pr": -129.2,
+   "N": -102,
+   "IN": -27.2
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 200,
+   "d": 3,
+   "Gr": 20,
+   "FSPL": 88.0,
+   "gas": 0.009,
+   "Pr": -109.2,
+   "N": -102,
+   "IN": -7.2
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 200,
+   "d": 3,
+   "Gr": 40,
+   "FSPL": 88.0,
+   "gas": 0.009,
+   "Pr": -89.2,
+   "N": -102,
+   "IN": 12.8
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 200,
+   "d": 10,
+   "Gr": 0,
+   "FSPL": 98.5,
+   "gas": 0.029,
+   "Pr": -139.7,
+   "N": -102,
+   "IN": -37.7
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 200,
+   "d": 10,
+   "Gr": 20,
+   "FSPL": 98.5,
+   "gas": 0.029,
+   "Pr": -119.7,
+   "N": -102,
+   "IN": -17.7
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 200,
+   "d": 10,
+   "Gr": 40,
+   "FSPL": 98.5,
+   "gas": 0.029,
+   "Pr": -99.7,
+   "N": -102,
+   "IN": 2.3
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 200,
+   "d": 100,
+   "Gr": 0,
+   "FSPL": 118.5,
+   "gas": 0.289,
+   "Pr": -160.0,
+   "N": -102,
+   "IN": -58.0
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 200,
+   "d": 100,
+   "Gr": 20,
+   "FSPL": 118.5,
+   "gas": 0.289,
+   "Pr": -140.0,
+   "N": -102,
+   "IN": -38.0
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 200,
+   "d": 100,
+   "Gr": 40,
+   "FSPL": 118.5,
+   "gas": 0.289,
+   "Pr": -120.0,
+   "N": -102,
+   "IN": -18.0
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 300,
+   "d": 3,
+   "Gr": 0,
+   "FSPL": 91.5,
+   "gas": 0.016,
+   "Pr": -132.8,
+   "N": -99,
+   "IN": -33.8
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 300,
+   "d": 3,
+   "Gr": 20,
+   "FSPL": 91.5,
+   "gas": 0.016,
+   "Pr": -112.8,
+   "N": -99,
+   "IN": -13.8
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 300,
+   "d": 3,
+   "Gr": 40,
+   "FSPL": 91.5,
+   "gas": 0.016,
+   "Pr": -92.8,
+   "N": -99,
+   "IN": 6.2
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 300,
+   "d": 10,
+   "Gr": 0,
+   "FSPL": 102.0,
+   "gas": 0.052,
+   "Pr": -143.3,
+   "N": -99,
+   "IN": -44.3
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 300,
+   "d": 10,
+   "Gr": 20,
+   "FSPL": 102.0,
+   "gas": 0.052,
+   "Pr": -123.3,
+   "N": -99,
+   "IN": -24.3
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 300,
+   "d": 10,
+   "Gr": 40,
+   "FSPL": 102.0,
+   "gas": 0.052,
+   "Pr": -103.3,
+   "N": -99,
+   "IN": -4.3
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 300,
+   "d": 100,
+   "Gr": 0,
+   "FSPL": 122.0,
+   "gas": 0.525,
+   "Pr": -163.7,
+   "N": -99,
+   "IN": -64.7
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 300,
+   "d": 100,
+   "Gr": 20,
+   "FSPL": 122.0,
+   "gas": 0.525,
+   "Pr": -143.7,
+   "N": -99,
+   "IN": -44.7
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 300,
+   "d": 100,
+   "Gr": 40,
+   "FSPL": 122.0,
+   "gas": 0.525,
+   "Pr": -123.7,
+   "N": -99,
+   "IN": -24.7
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 100,
+   "d": 3,
+   "Gr": 0,
+   "FSPL": 82.0,
+   "gas": 0.001,
+   "Pr": -91.9,
+   "N": -104,
+   "IN": 12.1
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 100,
+   "d": 3,
+   "Gr": 20,
+   "FSPL": 82.0,
+   "gas": 0.001,
+   "Pr": -71.9,
+   "N": -104,
+   "IN": 32.1
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 100,
+   "d": 3,
+   "Gr": 40,
+   "FSPL": 82.0,
+   "gas": 0.001,
+   "Pr": -51.9,
+   "N": -104,
+   "IN": 52.1
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 100,
+   "d": 10,
+   "Gr": 0,
+   "FSPL": 92.4,
+   "gas": 0.005,
+   "Pr": -102.4,
+   "N": -104,
+   "IN": 1.6
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 100,
+   "d": 10,
+   "Gr": 20,
+   "FSPL": 92.4,
+   "gas": 0.005,
+   "Pr": -82.4,
+   "N": -104,
+   "IN": 21.6
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 100,
+   "d": 10,
+   "Gr": 40,
+   "FSPL": 92.4,
+   "gas": 0.005,
+   "Pr": -62.4,
+   "N": -104,
+   "IN": 41.6
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 100,
+   "d": 100,
+   "Gr": 0,
+   "FSPL": 112.4,
+   "gas": 0.046,
+   "Pr": -122.4,
+   "N": -104,
+   "IN": -18.4
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 100,
+   "d": 100,
+   "Gr": 20,
+   "FSPL": 112.4,
+   "gas": 0.046,
+   "Pr": -102.4,
+   "N": -104,
+   "IN": 1.6
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 100,
+   "d": 100,
+   "Gr": 40,
+   "FSPL": 112.4,
+   "gas": 0.046,
+   "Pr": -82.4,
+   "N": -104,
+   "IN": 21.6
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 140,
+   "d": 3,
+   "Gr": 0,
+   "FSPL": 84.9,
+   "gas": 0.003,
+   "Pr": -94.8,
+   "N": -104,
+   "IN": 9.2
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 140,
+   "d": 3,
+   "Gr": 20,
+   "FSPL": 84.9,
+   "gas": 0.003,
+   "Pr": -74.8,
+   "N": -104,
+   "IN": 29.2
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 140,
+   "d": 3,
+   "Gr": 40,
+   "FSPL": 84.9,
+   "gas": 0.003,
+   "Pr": -54.8,
+   "N": -104,
+   "IN": 49.2
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 140,
+   "d": 10,
+   "Gr": 0,
+   "FSPL": 95.4,
+   "gas": 0.009,
+   "Pr": -105.3,
+   "N": -104,
+   "IN": -1.3
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 140,
+   "d": 10,
+   "Gr": 20,
+   "FSPL": 95.4,
+   "gas": 0.009,
+   "Pr": -85.3,
+   "N": -104,
+   "IN": 18.7
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 140,
+   "d": 10,
+   "Gr": 40,
+   "FSPL": 95.4,
+   "gas": 0.009,
+   "Pr": -65.3,
+   "N": -104,
+   "IN": 38.7
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 140,
+   "d": 100,
+   "Gr": 0,
+   "FSPL": 115.4,
+   "gas": 0.092,
+   "Pr": -125.4,
+   "N": -104,
+   "IN": -21.4
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 140,
+   "d": 100,
+   "Gr": 20,
+   "FSPL": 115.4,
+   "gas": 0.092,
+   "Pr": -105.4,
+   "N": -104,
+   "IN": -1.4
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 140,
+   "d": 100,
+   "Gr": 40,
+   "FSPL": 115.4,
+   "gas": 0.092,
+   "Pr": -85.4,
+   "N": -104,
+   "IN": 18.6
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 200,
+   "d": 3,
+   "Gr": 0,
+   "FSPL": 88.0,
+   "gas": 0.009,
+   "Pr": -97.9,
+   "N": -102,
+   "IN": 4.1
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 200,
+   "d": 3,
+   "Gr": 20,
+   "FSPL": 88.0,
+   "gas": 0.009,
+   "Pr": -77.9,
+   "N": -102,
+   "IN": 24.1
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 200,
+   "d": 3,
+   "Gr": 40,
+   "FSPL": 88.0,
+   "gas": 0.009,
+   "Pr": -57.9,
+   "N": -102,
+   "IN": 44.1
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 200,
+   "d": 10,
+   "Gr": 0,
+   "FSPL": 98.5,
+   "gas": 0.029,
+   "Pr": -108.4,
+   "N": -102,
+   "IN": -6.4
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 200,
+   "d": 10,
+   "Gr": 20,
+   "FSPL": 98.5,
+   "gas": 0.029,
+   "Pr": -88.4,
+   "N": -102,
+   "IN": 13.6
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 200,
+   "d": 10,
+   "Gr": 40,
+   "FSPL": 98.5,
+   "gas": 0.029,
+   "Pr": -68.4,
+   "N": -102,
+   "IN": 33.6
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 200,
+   "d": 100,
+   "Gr": 0,
+   "FSPL": 118.5,
+   "gas": 0.289,
+   "Pr": -128.7,
+   "N": -102,
+   "IN": -26.7
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 200,
+   "d": 100,
+   "Gr": 20,
+   "FSPL": 118.5,
+   "gas": 0.289,
+   "Pr": -108.7,
+   "N": -102,
+   "IN": -6.7
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 200,
+   "d": 100,
+   "Gr": 40,
+   "FSPL": 118.5,
+   "gas": 0.289,
+   "Pr": -88.7,
+   "N": -102,
+   "IN": 13.3
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 300,
+   "d": 3,
+   "Gr": 0,
+   "FSPL": 91.5,
+   "gas": 0.016,
+   "Pr": -101.5,
+   "N": -99,
+   "IN": -2.5
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 300,
+   "d": 3,
+   "Gr": 20,
+   "FSPL": 91.5,
+   "gas": 0.016,
+   "Pr": -81.5,
+   "N": -99,
+   "IN": 17.5
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 300,
+   "d": 3,
+   "Gr": 40,
+   "FSPL": 91.5,
+   "gas": 0.016,
+   "Pr": -61.5,
+   "N": -99,
+   "IN": 37.5
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 300,
+   "d": 10,
+   "Gr": 0,
+   "FSPL": 102.0,
+   "gas": 0.052,
+   "Pr": -112.0,
+   "N": -99,
+   "IN": -13.0
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 300,
+   "d": 10,
+   "Gr": 20,
+   "FSPL": 102.0,
+   "gas": 0.052,
+   "Pr": -92.0,
+   "N": -99,
+   "IN": 7.0
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 300,
+   "d": 10,
+   "Gr": 40,
+   "FSPL": 102.0,
+   "gas": 0.052,
+   "Pr": -72.0,
+   "N": -99,
+   "IN": 27.0
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 300,
+   "d": 100,
+   "Gr": 0,
+   "FSPL": 122.0,
+   "gas": 0.525,
+   "Pr": -132.4,
+   "N": -99,
+   "IN": -33.4
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 300,
+   "d": 100,
+   "Gr": 20,
+   "FSPL": 122.0,
+   "gas": 0.525,
+   "Pr": -112.4,
+   "N": -99,
+   "IN": -13.4
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 300,
+   "d": 100,
+   "Gr": 40,
+   "FSPL": 122.0,
+   "gas": 0.525,
+   "Pr": -92.4,
+   "N": -99,
+   "IN": 6.6
+  }
+ ],
+ "IN_distance": [
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 100,
+   "Gr": 0,
+   "d_m": 0.65
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 100,
+   "Gr": 20,
+   "d_m": 6.55
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 100,
+   "Gr": 40,
+   "d_m": 65.27
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 100,
+   "Gr": 50,
+   "d_m": 204.9
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 140,
+   "Gr": 0,
+   "d_m": 0.47
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 140,
+   "Gr": 20,
+   "d_m": 4.68
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 140,
+   "Gr": 40,
+   "d_m": 46.55
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 140,
+   "Gr": 50,
+   "d_m": 145.67
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 200,
+   "Gr": 0,
+   "d_m": 0.26
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 200,
+   "Gr": 20,
+   "d_m": 2.6
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 200,
+   "Gr": 40,
+   "d_m": 25.79
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 200,
+   "Gr": 50,
+   "d_m": 80.1
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 300,
+   "Gr": 0,
+   "d_m": 0.12
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 300,
+   "Gr": 20,
+   "d_m": 1.23
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 300,
+   "Gr": 40,
+   "d_m": 12.19
+  },
+  {
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "f": 300,
+   "Gr": 50,
+   "d_m": 37.95
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 100,
+   "Gr": 0,
+   "d_m": 24.04
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 100,
+   "Gr": 20,
+   "d_m": 237.69
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 100,
+   "Gr": 40,
+   "d_m": 2149.02
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 100,
+   "Gr": 50,
+   "d_m": 5650.08
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 140,
+   "Gr": 0,
+   "d_m": 17.16
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 140,
+   "Gr": 20,
+   "d_m": 168.86
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 140,
+   "Gr": 40,
+   "d_m": 1470.46
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 140,
+   "Gr": 50,
+   "d_m": 3677.66
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 200,
+   "Gr": 0,
+   "d_m": 9.53
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 200,
+   "Gr": 20,
+   "d_m": 92.69
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 200,
+   "Gr": 40,
+   "d_m": 745.93
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 200,
+   "Gr": 50,
+   "d_m": 1711.16
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 300,
+   "Gr": 0,
+   "d_m": 4.5
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 300,
+   "Gr": 20,
+   "d_m": 43.93
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 300,
+   "Gr": 40,
+   "d_m": 362.45
+  },
+  {
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "f": 300,
+   "Gr": 50,
+   "d_m": 852.48
+  }
+ ],
+ "RA769": {
+  "115": {
+   "note": "TA/TR from RA.769 150 GHz row",
+   "line_pfd_1MHz": -146.0,
+   "line_spfd": -206.0,
+   "cont_pfd_8GHz": -126.4,
+   "cont_spfd": -225.5,
+   "cont_pfd_per_MHz": -165.5
+  },
+  "150": {
+   "note": "RA.769 Table 2 check (-144)",
+   "line_pfd_1MHz": -143.6,
+   "line_spfd": -203.6,
+   "cont_pfd_8GHz": -124.1,
+   "cont_spfd": -223.2,
+   "cont_pfd_per_MHz": -163.2
+  },
+  "230": {
+   "note": "TA/TR from RA.769 220 GHz row",
+   "line_pfd_1MHz": -138.4,
+   "line_spfd": -198.4,
+   "cont_pfd_8GHz": -118.9,
+   "cont_spfd": -217.9,
+   "cont_pfd_per_MHz": -157.9
+  },
+  "265": {
+   "note": "RA.769 Table 2 check (-137)",
+   "line_pfd_1MHz": -136.4,
+   "line_spfd": -196.4,
+   "cont_pfd_8GHz": -116.9,
+   "cont_spfd": -215.9,
+   "cont_pfd_per_MHz": -155.9
+  },
+  "345": {
+   "note": "TA/TR extrapolated (author assumption)",
+   "line_pfd_1MHz": -133.3,
+   "line_spfd": -193.3,
+   "cont_pfd_8GHz": -113.8,
+   "cont_spfd": -212.8,
+   "cont_pfd_per_MHz": -152.8
+  }
+ },
+ "RAsep": [
+  {
+   "f": 115,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 0.828,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 2000 s",
+   "d_km": 1.36
+  },
+  {
+   "f": 115,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 0.828,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 2.44
+  },
+  {
+   "f": 115,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 0.828,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 7.29
+  },
+  {
+   "f": 115,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 0.828,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 2000 s",
+   "d_km": 14.4
+  },
+  {
+   "f": 115,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 0.828,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 18.83
+  },
+  {
+   "f": 115,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 0.828,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 30.18
+  },
+  {
+   "f": 115,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 0.828,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 2000 s",
+   "d_km": 22.39
+  },
+  {
+   "f": 115,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 0.828,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 27.49
+  },
+  {
+   "f": 115,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 0.828,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 39.89
+  },
+  {
+   "f": 115,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 1.828,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 2000 s",
+   "d_km": 1.2
+  },
+  {
+   "f": 115,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 1.828,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 2.02
+  },
+  {
+   "f": 115,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 1.828,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 5.05
+  },
+  {
+   "f": 115,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 1.828,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 2000 s",
+   "d_km": 8.84
+  },
+  {
+   "f": 115,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 1.828,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 11.06
+  },
+  {
+   "f": 115,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 1.828,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 16.53
+  },
+  {
+   "f": 115,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 1.828,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 2000 s",
+   "d_km": 12.8
+  },
+  {
+   "f": 115,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 1.828,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 15.25
+  },
+  {
+   "f": 115,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 1.828,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 21.1
+  },
+  {
+   "f": 115,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 0.362,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 2000 s",
+   "d_km": 1.45
+  },
+  {
+   "f": 115,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 0.362,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 2.75
+  },
+  {
+   "f": 115,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 0.362,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 9.72
+  },
+  {
+   "f": 115,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 0.362,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 2000 s",
+   "d_km": 22.35
+  },
+  {
+   "f": 115,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 0.362,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 31.04
+  },
+  {
+   "f": 115,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 0.362,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 54.71
+  },
+  {
+   "f": 115,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 0.362,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 2000 s",
+   "d_km": 38.3
+  },
+  {
+   "f": 115,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 0.362,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 48.97
+  },
+  {
+   "f": 115,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 0.362,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 75.77
+  },
+  {
+   "f": 115,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.162,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 2000 s",
+   "d_km": 1.5
+  },
+  {
+   "f": 115,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.162,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 2.92
+  },
+  {
+   "f": 115,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.162,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 11.73
+  },
+  {
+   "f": 115,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.162,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 2000 s",
+   "d_km": 31.57
+  },
+  {
+   "f": 115,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.162,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 47.15
+  },
+  {
+   "f": 115,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.162,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 93.76
+  },
+  {
+   "f": 115,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.162,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 2000 s",
+   "d_km": 60.95
+  },
+  {
+   "f": 115,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.162,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 82.08
+  },
+  {
+   "f": 115,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.162,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 137.81
+  },
+  {
+   "f": 115,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.133,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 2000 s",
+   "d_km": 1.51
+  },
+  {
+   "f": 115,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.133,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 2.95
+  },
+  {
+   "f": 115,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.133,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 12.12
+  },
+  {
+   "f": 115,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.133,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 2000 s",
+   "d_km": 33.83
+  },
+  {
+   "f": 115,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.133,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 51.5
+  },
+  {
+   "f": 115,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.133,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 105.92
+  },
+  {
+   "f": 115,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.133,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 2000 s",
+   "d_km": 67.43
+  },
+  {
+   "f": 115,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.133,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 92.14
+  },
+  {
+   "f": 115,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.133,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 158.31
+  },
+  {
+   "f": 230,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 2.634,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 2000 s",
+   "d_km": 0.55
+  },
+  {
+   "f": 230,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 2.634,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 0.96
+  },
+  {
+   "f": 230,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 2.634,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 2.69
+  },
+  {
+   "f": 230,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 2.634,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 2000 s",
+   "d_km": 5.08
+  },
+  {
+   "f": 230,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 2.634,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 6.53
+  },
+  {
+   "f": 230,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 2.634,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 10.19
+  },
+  {
+   "f": 230,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 2.634,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 2000 s",
+   "d_km": 7.68
+  },
+  {
+   "f": 230,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 2.634,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 9.32
+  },
+  {
+   "f": 230,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 2.634,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 13.28
+  },
+  {
+   "f": 230,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 7.309,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 2000 s",
+   "d_km": 0.44
+  },
+  {
+   "f": 230,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 7.309,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 0.71
+  },
+  {
+   "f": 230,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 7.309,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 1.59
+  },
+  {
+   "f": 230,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 7.309,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 2000 s",
+   "d_km": 2.62
+  },
+  {
+   "f": 230,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 7.309,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 3.2
+  },
+  {
+   "f": 230,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 7.309,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 4.61
+  },
+  {
+   "f": 230,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 7.309,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 2000 s",
+   "d_km": 3.65
+  },
+  {
+   "f": 230,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 7.309,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 4.28
+  },
+  {
+   "f": 230,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 7.309,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 5.78
+  },
+  {
+   "f": 230,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 0.827,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 2000 s",
+   "d_km": 0.61
+  },
+  {
+   "f": 230,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 0.827,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 1.15
+  },
+  {
+   "f": 230,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 0.827,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 4.11
+  },
+  {
+   "f": 230,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 0.827,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 2000 s",
+   "d_km": 9.55
+  },
+  {
+   "f": 230,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 0.827,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 13.31
+  },
+  {
+   "f": 230,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 0.827,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 23.62
+  },
+  {
+   "f": 230,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 0.827,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 2000 s",
+   "d_km": 16.47
+  },
+  {
+   "f": 230,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 0.827,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 21.11
+  },
+  {
+   "f": 230,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 0.827,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 32.81
+  },
+  {
+   "f": 230,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.221,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 2000 s",
+   "d_km": 0.63
+  },
+  {
+   "f": 230,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.221,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 1.25
+  },
+  {
+   "f": 230,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.221,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 5.31
+  },
+  {
+   "f": 230,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.221,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 2000 s",
+   "d_km": 15.83
+  },
+  {
+   "f": 230,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.221,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 25.0
+  },
+  {
+   "f": 230,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.221,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 55.06
+  },
+  {
+   "f": 230,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.221,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 2000 s",
+   "d_km": 33.58
+  },
+  {
+   "f": 230,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.221,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 47.28
+  },
+  {
+   "f": 230,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.221,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 85.22
+  },
+  {
+   "f": 230,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.072,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 2000 s",
+   "d_km": 0.64
+  },
+  {
+   "f": 230,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.072,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 1.27
+  },
+  {
+   "f": 230,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.072,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 5.8
+  },
+  {
+   "f": 230,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.072,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 2000 s",
+   "d_km": 20.07
+  },
+  {
+   "f": 230,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.072,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 35.31
+  },
+  {
+   "f": 230,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.072,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 98.93
+  },
+  {
+   "f": 230,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.072,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 2000 s",
+   "d_km": 51.59
+  },
+  {
+   "f": 230,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.072,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 80.87
+  },
+  {
+   "f": 230,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.072,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 175.51
+  },
+  {
+   "f": 345,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 9.42,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 2000 s",
+   "d_km": 0.27
+  },
+  {
+   "f": 345,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 9.42,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 0.44
+  },
+  {
+   "f": 345,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 9.42,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 1.07
+  },
+  {
+   "f": 345,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 9.42,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 2000 s",
+   "d_km": 1.82
+  },
+  {
+   "f": 345,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 9.42,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 2.26
+  },
+  {
+   "f": 345,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 9.42,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 3.34
+  },
+  {
+   "f": 345,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 9.42,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 2000 s",
+   "d_km": 2.6
+  },
+  {
+   "f": 345,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 9.42,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 3.08
+  },
+  {
+   "f": 345,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "gamma": 9.42,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 4.23
+  },
+  {
+   "f": 345,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 25.599,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 2000 s",
+   "d_km": 0.2
+  },
+  {
+   "f": 345,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 25.599,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 0.3
+  },
+  {
+   "f": 345,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 25.599,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 0.59
+  },
+  {
+   "f": 345,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 25.599,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 2000 s",
+   "d_km": 0.91
+  },
+  {
+   "f": 345,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 25.599,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 1.08
+  },
+  {
+   "f": 345,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 25.599,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 1.5
+  },
+  {
+   "f": 345,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 25.599,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 2000 s",
+   "d_km": 1.22
+  },
+  {
+   "f": 345,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 25.599,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 1.4
+  },
+  {
+   "f": 345,
+   "atm": "sea level humid (1013 hPa,30C,20 g/m3)",
+   "gamma": 25.599,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 1.84
+  },
+  {
+   "f": 345,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 2.989,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 2000 s",
+   "d_km": 0.32
+  },
+  {
+   "f": 345,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 2.989,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 0.58
+  },
+  {
+   "f": 345,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 2.989,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 1.81
+  },
+  {
+   "f": 345,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 2.989,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 2000 s",
+   "d_km": 3.69
+  },
+  {
+   "f": 345,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 2.989,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 4.89
+  },
+  {
+   "f": 345,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 2.989,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 7.98
+  },
+  {
+   "f": 345,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 2.989,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 2000 s",
+   "d_km": 5.85
+  },
+  {
+   "f": 345,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 2.989,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 7.24
+  },
+  {
+   "f": 345,
+   "atm": "mid-alt site ~1.9 km (810 hPa,10C,3 g/m3)",
+   "gamma": 2.989,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 10.64
+  },
+  {
+   "f": 345,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.785,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 2000 s",
+   "d_km": 0.35
+  },
+  {
+   "f": 345,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.785,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 0.67
+  },
+  {
+   "f": 345,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.785,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 2.66
+  },
+  {
+   "f": 345,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.785,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 2000 s",
+   "d_km": 6.99
+  },
+  {
+   "f": 345,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.785,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 10.33
+  },
+  {
+   "f": 345,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.785,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 20.14
+  },
+  {
+   "f": 345,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.785,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 2000 s",
+   "d_km": 13.25
+  },
+  {
+   "f": 345,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.785,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 17.69
+  },
+  {
+   "f": 345,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "gamma": 0.785,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 29.31
+  },
+  {
+   "f": 345,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.247,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 2000 s",
+   "d_km": 0.35
+  },
+  {
+   "f": 345,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.247,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 0.7
+  },
+  {
+   "f": 345,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.247,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 3.1
+  },
+  {
+   "f": 345,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.247,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 2000 s",
+   "d_km": 9.92
+  },
+  {
+   "f": 345,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.247,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 16.44
+  },
+  {
+   "f": 345,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.247,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 39.88
+  },
+  {
+   "f": 345,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.247,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 2000 s",
+   "d_km": 22.87
+  },
+  {
+   "f": 345,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.247,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "line, 10 h (-6 dB)",
+   "d_km": 33.6
+  },
+  {
+   "f": 345,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "gamma": 0.247,
+   "limit": "1000 pW/cm2 @3 m (95.3379, >200 GHz)",
+   "criterion": "continuum (per MHz)",
+   "d_km": 65.0
+  }
+ ],
+ "RAsep_freespace": {
+  "115": {
+   "15.209 avg (500 uV/m @3 m)": 1.55,
+   "90 pW/cm2 @3 m (15.255/15.258 spurious)": 56.79
+  },
+  "230": {
+   "15.209 avg (500 uV/m @3 m)": 0.64,
+   "90 pW/cm2 @3 m (15.255/15.258 spurious)": 23.67
+  },
+  "345": {
+   "15.209 avg (500 uV/m @3 m)": 0.36,
+   "90 pW/cm2 @3 m (15.255/15.258 spurious)": 13.16
+  }
+ },
+ "horizon_km": {
+  "1900": 180.0,
+  "4200": 267.0,
+  "5000": 291.0
+ },
+ "RAagg": [
+  {
+   "f": 115,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "D_km": 10.0,
+   "margin_dB": 24.5,
+   "Nmax": 282.0
+  },
+  {
+   "f": 115,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "D_km": 30.0,
+   "margin_dB": 50.6,
+   "Nmax": 115000.0
+  },
+  {
+   "f": 115,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "D_km": 50.0,
+   "margin_dB": 71.6,
+   "Nmax": 14400000.0
+  },
+  {
+   "f": 115,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "D_km": 10.0,
+   "margin_dB": 17.8,
+   "Nmax": 60.7
+  },
+  {
+   "f": 115,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "D_km": 30.0,
+   "margin_dB": 30.6,
+   "Nmax": 1150.0
+  },
+  {
+   "f": 115,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "D_km": 50.0,
+   "margin_dB": 38.3,
+   "Nmax": 6720.0
+  },
+  {
+   "f": 115,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "D_km": 10.0,
+   "margin_dB": 17.5,
+   "Nmax": 56.9
+  },
+  {
+   "f": 115,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "D_km": 30.0,
+   "margin_dB": 29.8,
+   "Nmax": 944.0
+  },
+  {
+   "f": 115,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "D_km": 50.0,
+   "margin_dB": 36.8,
+   "Nmax": 4840.0
+  },
+  {
+   "f": 230,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "D_km": 10.0,
+   "margin_dB": 50.2,
+   "Nmax": 104000.0
+  },
+  {
+   "f": 230,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "D_km": 30.0,
+   "margin_dB": 112.4,
+   "Nmax": 173000000000.0
+  },
+  {
+   "f": 230,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "D_km": 50.0,
+   "margin_dB": 169.5,
+   "Nmax": 8.87e+16
+  },
+  {
+   "f": 230,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "D_km": 10.0,
+   "margin_dB": 26.0,
+   "Nmax": 401.0
+  },
+  {
+   "f": 230,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "D_km": 30.0,
+   "margin_dB": 40.0,
+   "Nmax": 9980.0
+  },
+  {
+   "f": 230,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "D_km": 50.0,
+   "margin_dB": 48.8,
+   "Nmax": 76700.0
+  },
+  {
+   "f": 230,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "D_km": 10.0,
+   "margin_dB": 24.5,
+   "Nmax": 284.0
+  },
+  {
+   "f": 230,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "D_km": 30.0,
+   "margin_dB": 35.5,
+   "Nmax": 3560.0
+  },
+  {
+   "f": 230,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "D_km": 50.0,
+   "margin_dB": 41.4,
+   "Nmax": 13700.0
+  },
+  {
+   "f": 345,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "D_km": 10.0,
+   "margin_dB": 123.1,
+   "Nmax": 2050000000000.0
+  },
+  {
+   "f": 345,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "D_km": 30.0,
+   "margin_dB": 321.1,
+   "Nmax": 1.28e+32
+  },
+  {
+   "f": 345,
+   "atm": "sea level std (1013 hPa,15C,7.5 g/m3)",
+   "D_km": 50.0,
+   "margin_dB": 513.9,
+   "Nmax": 2.46e+51
+  },
+  {
+   "f": 345,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "D_km": 10.0,
+   "margin_dB": 36.8,
+   "Nmax": 4750.0
+  },
+  {
+   "f": 345,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "D_km": 30.0,
+   "margin_dB": 62.0,
+   "Nmax": 1590000.0
+  },
+  {
+   "f": 345,
+   "atm": "high dry site ~4-5 km (560 hPa,-5C,1 g/m3)",
+   "D_km": 50.0,
+   "margin_dB": 82.1,
+   "Nmax": 164000000.0
+  },
+  {
+   "f": 345,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "D_km": 10.0,
+   "margin_dB": 31.4,
+   "Nmax": 1380.0
+  },
+  {
+   "f": 345,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "D_km": 30.0,
+   "margin_dB": 45.9,
+   "Nmax": 38800.0
+  },
+  {
+   "f": 345,
+   "atm": "very dry ~5 km (550 hPa,-10C,0.3 g/m3)",
+   "D_km": 50.0,
+   "margin_dB": 55.3,
+   "Nmax": 337000.0
+  }
+ ],
+ "EESS": [
+  {
+   "f": 118.75,
+   "band": "115.25-122.25 (N)",
+   "rho_surf": 7.5,
+   "zenith_att_dB": 113.9,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "ref_bw": 200,
+   "thr": -166,
+   "dev_per_km2": 804000000000.0
+  },
+  {
+   "f": 118.75,
+   "band": "115.25-122.25 (N)",
+   "rho_surf": 7.5,
+   "zenith_att_dB": 113.9,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "ref_bw": 200,
+   "thr": -166,
+   "dev_per_km2": 595000000.0
+  },
+  {
+   "f": 118.75,
+   "band": "115.25-122.25 (N)",
+   "rho_surf": 2.0,
+   "zenith_att_dB": 113.1,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "ref_bw": 200,
+   "thr": -166,
+   "dev_per_km2": 674000000000.0
+  },
+  {
+   "f": 118.75,
+   "band": "115.25-122.25 (N)",
+   "rho_surf": 2.0,
+   "zenith_att_dB": 113.1,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "ref_bw": 200,
+   "thr": -166,
+   "dev_per_km2": 499000000.0
+  },
+  {
+   "f": 150,
+   "band": "148.5-151.5 (N)",
+   "rho_surf": 7.5,
+   "zenith_att_dB": 2.0,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "ref_bw": 500,
+   "thr": -159,
+   "dev_per_km2": 16.6
+  },
+  {
+   "f": 150,
+   "band": "148.5-151.5 (N)",
+   "rho_surf": 7.5,
+   "zenith_att_dB": 2.0,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "ref_bw": 500,
+   "thr": -159,
+   "dev_per_km2": 0.0123
+  },
+  {
+   "f": 150,
+   "band": "148.5-151.5 (N)",
+   "rho_surf": 2.0,
+   "zenith_att_dB": 0.5,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "ref_bw": 500,
+   "thr": -159,
+   "dev_per_km2": 11.9
+  },
+  {
+   "f": 150,
+   "band": "148.5-151.5 (N)",
+   "rho_surf": 2.0,
+   "zenith_att_dB": 0.5,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "ref_bw": 500,
+   "thr": -159,
+   "dev_per_km2": 0.00883
+  },
+  {
+   "f": 157,
+   "band": "155.5-158.5 (N)",
+   "rho_surf": 7.5,
+   "zenith_att_dB": 2.4,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "ref_bw": 200,
+   "thr": -163,
+   "dev_per_km2": 19.7
+  },
+  {
+   "f": 157,
+   "band": "155.5-158.5 (N)",
+   "rho_surf": 7.5,
+   "zenith_att_dB": 2.4,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "ref_bw": 200,
+   "thr": -163,
+   "dev_per_km2": 0.0146
+  },
+  {
+   "f": 157,
+   "band": "155.5-158.5 (N)",
+   "rho_surf": 2.0,
+   "zenith_att_dB": 0.6,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "ref_bw": 200,
+   "thr": -163,
+   "dev_per_km2": 13.3
+  },
+  {
+   "f": 157,
+   "band": "155.5-158.5 (N)",
+   "rho_surf": 2.0,
+   "zenith_att_dB": 0.6,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "ref_bw": 200,
+   "thr": -163,
+   "dev_per_km2": 0.00983
+  },
+  {
+   "f": 165.5,
+   "band": "164-167 (N)",
+   "rho_surf": 7.5,
+   "zenith_att_dB": 3.3,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "ref_bw": 200,
+   "thr": -163,
+   "dev_per_km2": 27.0
+  },
+  {
+   "f": 165.5,
+   "band": "164-167 (N)",
+   "rho_surf": 7.5,
+   "zenith_att_dB": 3.3,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "ref_bw": 200,
+   "thr": -163,
+   "dev_per_km2": 0.02
+  },
+  {
+   "f": 165.5,
+   "band": "164-167 (N)",
+   "rho_surf": 2.0,
+   "zenith_att_dB": 0.9,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "ref_bw": 200,
+   "thr": -163,
+   "dev_per_km2": 15.5
+  },
+  {
+   "f": 165.5,
+   "band": "164-167 (N)",
+   "rho_surf": 2.0,
+   "zenith_att_dB": 0.9,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "ref_bw": 200,
+   "thr": -163,
+   "dev_per_km2": 0.0115
+  },
+  {
+   "f": 176,
+   "band": "174.8-191.8 (N), wing",
+   "rho_surf": 7.5,
+   "zenith_att_dB": 9.5,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "ref_bw": 200,
+   "thr": -163,
+   "dev_per_km2": 130.0
+  },
+  {
+   "f": 176,
+   "band": "174.8-191.8 (N), wing",
+   "rho_surf": 7.5,
+   "zenith_att_dB": 9.5,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "ref_bw": 200,
+   "thr": -163,
+   "dev_per_km2": 0.0959
+  },
+  {
+   "f": 176,
+   "band": "174.8-191.8 (N), wing",
+   "rho_surf": 2.0,
+   "zenith_att_dB": 2.5,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "ref_bw": 200,
+   "thr": -163,
+   "dev_per_km2": 25.7
+  },
+  {
+   "f": 176,
+   "band": "174.8-191.8 (N), wing",
+   "rho_surf": 2.0,
+   "zenith_att_dB": 2.5,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "ref_bw": 200,
+   "thr": -163,
+   "dev_per_km2": 0.019
+  },
+  {
+   "f": 183.31,
+   "band": "174.8-191.8 (N), line centre",
+   "rho_surf": 7.5,
+   "zenith_att_dB": 80.9,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "ref_bw": 200,
+   "thr": -163,
+   "dev_per_km2": 1910000000.0
+  },
+  {
+   "f": 183.31,
+   "band": "174.8-191.8 (N), line centre",
+   "rho_surf": 7.5,
+   "zenith_att_dB": 80.9,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "ref_bw": 200,
+   "thr": -163,
+   "dev_per_km2": 1410000.0
+  },
+  {
+   "f": 183.31,
+   "band": "174.8-191.8 (N), line centre",
+   "rho_surf": 2.0,
+   "zenith_att_dB": 21.9,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "ref_bw": 200,
+   "thr": -163,
+   "dev_per_km2": 2420.0
+  },
+  {
+   "f": 183.31,
+   "band": "174.8-191.8 (N), line centre",
+   "rho_surf": 2.0,
+   "zenith_att_dB": 21.9,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "ref_bw": 200,
+   "thr": -163,
+   "dev_per_km2": 1.79
+  },
+  {
+   "f": 190,
+   "band": "174.8-191.8 (N), wing",
+   "rho_surf": 7.5,
+   "zenith_att_dB": 12.6,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "ref_bw": 200,
+   "thr": -163,
+   "dev_per_km2": 302.0
+  },
+  {
+   "f": 190,
+   "band": "174.8-191.8 (N), wing",
+   "rho_surf": 7.5,
+   "zenith_att_dB": 12.6,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "ref_bw": 200,
+   "thr": -163,
+   "dev_per_km2": 0.224
+  },
+  {
+   "f": 190,
+   "band": "174.8-191.8 (N), wing",
+   "rho_surf": 2.0,
+   "zenith_att_dB": 3.3,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "ref_bw": 200,
+   "thr": -163,
+   "dev_per_km2": 35.9
+  },
+  {
+   "f": 190,
+   "band": "174.8-191.8 (N), wing",
+   "rho_surf": 2.0,
+   "zenith_att_dB": 3.3,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "ref_bw": 200,
+   "thr": -163,
+   "dev_per_km2": 0.0266
+  },
+  {
+   "f": 229,
+   "band": "226-231.5 (N)",
+   "rho_surf": 7.5,
+   "zenith_att_dB": 4.6,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "ref_bw": 200,
+   "thr": -160,
+   "dev_per_km2": 139.0
+  },
+  {
+   "f": 229,
+   "band": "226-231.5 (N)",
+   "rho_surf": 7.5,
+   "zenith_att_dB": 4.6,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "ref_bw": 200,
+   "thr": -160,
+   "dev_per_km2": 0.103
+  },
+  {
+   "f": 229,
+   "band": "226-231.5 (N)",
+   "rho_surf": 2.0,
+   "zenith_att_dB": 1.2,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "ref_bw": 200,
+   "thr": -160,
+   "dev_per_km2": 63.9
+  },
+  {
+   "f": 229,
+   "band": "226-231.5 (N)",
+   "rho_surf": 2.0,
+   "zenith_att_dB": 1.2,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "ref_bw": 200,
+   "thr": -160,
+   "dev_per_km2": 0.0473
+  }
+ ],
+ "measure": [
+  {
+   "f": 100,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "DANL": -150,
+   "N_1MHz": -90,
+   "horn_D_mm": 21.2,
+   "farfield_m": 0.299,
+   "dmax_m": 0.52,
+   "Pr_at3m": -99.2
+  },
+  {
+   "f": 100,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "DANL": -150,
+   "N_1MHz": -90,
+   "horn_D_mm": 21.2,
+   "farfield_m": 0.299,
+   "dmax_m": 19.119,
+   "Pr_at3m": -67.9
+  },
+  {
+   "f": 140,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "DANL": -150,
+   "N_1MHz": -90,
+   "horn_D_mm": 15.1,
+   "farfield_m": 0.214,
+   "dmax_m": 0.372,
+   "Pr_at3m": -102.1
+  },
+  {
+   "f": 140,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "DANL": -150,
+   "N_1MHz": -90,
+   "horn_D_mm": 15.1,
+   "farfield_m": 0.214,
+   "dmax_m": 13.656,
+   "Pr_at3m": -70.8
+  },
+  {
+   "f": 200,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "DANL": -150,
+   "N_1MHz": -90,
+   "horn_D_mm": 10.6,
+   "farfield_m": 0.15,
+   "dmax_m": 0.26,
+   "Pr_at3m": -105.2
+  },
+  {
+   "f": 200,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "DANL": -150,
+   "N_1MHz": -90,
+   "horn_D_mm": 10.6,
+   "farfield_m": 0.15,
+   "dmax_m": 9.559,
+   "Pr_at3m": -73.9
+  },
+  {
+   "f": 300,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "DANL": -149,
+   "N_1MHz": -89,
+   "horn_D_mm": 7.1,
+   "farfield_m": 0.1,
+   "dmax_m": 0.155,
+   "Pr_at3m": -108.8
+  },
+  {
+   "f": 300,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "DANL": -149,
+   "N_1MHz": -89,
+   "horn_D_mm": 7.1,
+   "farfield_m": 0.1,
+   "dmax_m": 5.68,
+   "Pr_at3m": -77.5
+  },
+  {
+   "f": 450,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "DANL": -148,
+   "N_1MHz": -88,
+   "horn_D_mm": 4.7,
+   "farfield_m": 0.066,
+   "dmax_m": 0.092,
+   "Pr_at3m": -112.3
+  },
+  {
+   "f": 450,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "DANL": -148,
+   "N_1MHz": -88,
+   "horn_D_mm": 4.7,
+   "farfield_m": 0.066,
+   "dmax_m": 3.375,
+   "Pr_at3m": -81.0
+  },
+  {
+   "f": 600,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "DANL": -145,
+   "N_1MHz": -85,
+   "horn_D_mm": 3.5,
+   "farfield_m": 0.05,
+   "dmax_m": 0.049,
+   "Pr_at3m": -114.8
+  },
+  {
+   "f": 600,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "DANL": -145,
+   "N_1MHz": -85,
+   "horn_D_mm": 3.5,
+   "farfield_m": 0.05,
+   "dmax_m": 1.792,
+   "Pr_at3m": -83.5
+  },
+  {
+   "f": 750,
+   "limit": "15.209 avg (500 uV/m @3 m)",
+   "DANL": -145,
+   "N_1MHz": -85,
+   "horn_D_mm": 2.8,
+   "farfield_m": 0.04,
+   "dmax_m": 0.039,
+   "Pr_at3m": -116.7
+  },
+  {
+   "f": 750,
+   "limit": "90 pW/cm2 @3 m (15.255/15.258 spurious)",
+   "DANL": -145,
+   "N_1MHz": -85,
+   "horn_D_mm": 2.8,
+   "farfield_m": 0.04,
+   "dmax_m": 1.433,
+   "Pr_at3m": -85.4
+  }
+ ],
+ "penetration": {
+  "Plasterboard 12.5 mm": {
+   "28": 2.7,
+   "60": 5.5,
+   "100": 8.5,
+   "140": 11.5,
+   "200": 15.8,
+   "300": 22.9
+  },
+  "Glass 6 mm": {
+   "28": 2.5,
+   "60": 4.4,
+   "100": 8.2,
+   "140": 12.2,
+   "200": 18.7,
+   "300": 31.0
+  },
+  "Concrete 100 mm": {
+   "28": 46.2,
+   "60": 82.6,
+   "100": 122.5,
+   "140": 159.0,
+   "200": 209.7,
+   "300": 287.5
+  },
+  "Wood 20 mm": {
+   "28": 4.2,
+   "60": 9.0,
+   "100": 15.4,
+   "140": 22.0,
+   "200": 32.1,
+   "300": 49.5
+  }
+ }
+}
